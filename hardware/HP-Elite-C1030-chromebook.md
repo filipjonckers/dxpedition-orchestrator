@@ -48,7 +48,7 @@ cd; curl -LO mrchromebox.tech/firmware-util.sh && sudo bash firmware-util.sh
 8. To replace the original firmware, type 2 and press Enter to select Install/Update UEFI (Full ROM) Firmware.
 9. Type Y to confirm you understand the risks.
 10. Read and confirm the next options if you agree.
-9. Once the firmware is flashed successfully, a green success message will appear. Power off the Chromebook.
+9. Once the firmware is flashed successfully, a green success message will appear. Return to the main menu. Press "P" to Power off the Chromebook.
 10. Unplug the wall charger, reconnect your internal battery cable, and screw the bottom cover back on. Your Chromebook is now essentially a standard PC.
 
 ## Install Windows
